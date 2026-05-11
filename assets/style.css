@@ -490,6 +490,11 @@ body {
 .text-center {
     text-align: center !important;
 }
+.sidebar-logo1 {
+    width: 20px;
+    height: 20px;
+    color: white;
+}
 
 /* --- RESPONSIVE DESIGN (Media Queries) --- */
 @media (max-width: 768px) {

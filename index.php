@@ -21,8 +21,8 @@ $banner_pic = isset($_SESSION['banner_pic']) && !empty($_SESSION['banner_pic']) 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sistem Parkir - Manajemen Kendaraan</title>
-    <link rel="stylesheet" href="assets/style.css">
+    <title>Sistem Manajemen Inventaris Lab Komputer</title>
+    <link rel="stylesheet" href="assets/style.css?v=<?= time(); ?>">
 </head>
 <body>
     <div class="sidebar">
@@ -31,9 +31,9 @@ $banner_pic = isset($_SESSION['banner_pic']) && !empty($_SESSION['banner_pic']) 
             <h2>KillLabs</h2>
         </div>
         <ul>
-            <li class="<?= ($page == 'dashboard' || $page == '') ? 'active' : '' ?>"><a href="index.php?page=dashboard">Dashboard</a></li>
-            <li class="<?= ($page == 'table') ? 'active' : '' ?>"><a href="index.php?page=table">Data Komputer</a></li>
-            <li class="<?= ($page == 'form') ? 'active' : '' ?>"><a href="index.php?page=form">Form Komputer</a></li>
+            <li class="<?= ($page == 'dashboard' || $page == '') ? 'active' : '' ?>"><a href="index.php?page=dashboard"> <img class="sidebar-logo1" src="assets/Export/icons8-dashboard-25 (1).png">Dashboard</a></li>
+            <li class="<?= ($page == 'table') ? 'active' : '' ?>"><a href="index.php?page=table"><img class="sidebar-logo1" src="assets/Export/icons8-table-25.png">Data Komputer</a></li>
+            <li class="<?= ($page == 'form') ? 'active' : '' ?>"><a href="index.php?page=form"><img  class="sidebar-logo1"  src="assets/Export/icons8-form-25.png">Form Komputer</a></li>
         </ul>
 
         <!-- Shape Bunder -->
@@ -54,7 +54,7 @@ $banner_pic = isset($_SESSION['banner_pic']) && !empty($_SESSION['banner_pic']) 
         <div class="header">
             <div class="header-left">
                 <img src="assets/Export/menu.svg" alt="Menu" class="menu-icon" width="24" id="menuToggle" style="cursor:pointer;" onerror="this.style.display='none'">
-                <h3>Sistem Manajemen Labs Terpadu</h3>
+                <h3>Sistem Manajemen Inventaris Lab Komputer</h3>
             </div>
             <div class="user-info" style="position: relative; cursor: pointer;">
                 <img src="<?php echo htmlspecialchars($profile_pic); ?>" alt="User" class="profile-img" onerror="this.onerror=null; this.src='https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.x/svgs/solid/user.svg';">

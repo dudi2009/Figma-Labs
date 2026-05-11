@@ -56,7 +56,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         }
         .auth-image {
             width: 60%;
-            background: url('assets/Export/login and register image.jpg') center/cover;
+            background: url('assets/Export/log-secured-access-verify-identity-password-concept.jpg') center/cover;
             border-radius: 0px 40px 100px 0px; /* Lengkungan serong */
         }
         .auth-form {
